@@ -9,7 +9,7 @@
 
 			dconf.settings."org/gnome/desktop/interface".color-scheme = "prefer-dark";
 
-			home.pointerCursors.enable = true;
+			home.pointerCursor.enable = true;
 
 			programs.home-manager.enable = true;
 
