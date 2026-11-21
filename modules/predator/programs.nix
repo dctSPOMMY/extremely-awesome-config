@@ -8,7 +8,7 @@
 				dconf.enable = true;
 				git.enable = true;
 				fish.enable = true;
-				niri.ebable = true;
+				niri.enable = true;
 				steam.enable = true;
 				obs-studio.enable = true;
 				throne = {
