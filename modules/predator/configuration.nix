@@ -22,12 +22,26 @@
 					enable = true;
 					efiSupport = true;
 					maxGenerations = 10;
+					extraEntries = ''
+						/Windows
+						protocol: efi
+						path: boot():/EFI/Microsoft/Boot/bootmgfw.efi
+					'';
 				};
 				efi.canTouchEfiVariables = true;
 			};
 
+			boot = {
+				plymouth.enable = true;
+				consoleLogLevel = 0;
+				kernelParams = [
+					"quiet"
+					"udev.log_level=3"
+					"rd.udev.log_level=3"
+				];
+			};
+
 			services.displayManager.enable = true;
-			systemd.services.lidm.enable = true;
 			services.lidm.config = "catppuccin-mocha";
 
 			services.pipewire = {
@@ -74,12 +88,6 @@
 			services.libinput.enable = true;
 
 			services.ratbagd.enable = true;
-
-			environment.etc."libinput/local-overrides.quirks".text = ''
-				[Never Debounce Generic]
-				MatchUdevType=mouse
-				ModelBouncingKeys=1
-			'';
 
 			networking.networkmanager.enable = true;
 
