@@ -34,6 +34,7 @@
 			boot = {
 				plymouth.enable = true;
 				consoleLogLevel = 0;
+				initrd.kernelModules = [ "i915" ];
 				kernelParams = [
 					"quiet"
 					"udev.log_level=3"
@@ -43,6 +44,7 @@
 
 			services.displayManager.enable = true;
 			services.lidm.config = "catppuccin-mocha";
+			systemd.services.lidm.path = [ pkgs.bash ];
 
 			services.pipewire = {
 				enable = true;
