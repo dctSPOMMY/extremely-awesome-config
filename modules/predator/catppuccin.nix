@@ -11,6 +11,7 @@
 				flavor = "mocha";
 				accent = "mauve";
 
+				tty.enable = true;
 				limine.enable = true;
 
 			};
