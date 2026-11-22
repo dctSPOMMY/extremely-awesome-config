@@ -44,7 +44,14 @@
 
 			services.displayManager.enable = true;
 			services.lidm.config = "catppuccin-mocha";
-			systemd.services.lidm.path = [ pkgs.bash ];
+			systemd.services.lidm = {
+				path = [ pkgs.bash ];
+				environment = {
+  					XDG_SESSION_CLASS = "user";
+					XDG_SEAT = "seat0";
+					XDG_VTNR = "7";
+				};
+			};
 
 			services.pipewire = {
 				enable = true;
