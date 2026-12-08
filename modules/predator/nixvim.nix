@@ -78,19 +78,6 @@
 						};
 					};
 
-					avante = {
-						enable = true;
-						settings = {
-							provider = "ollama";
-							mode = "legacy";
-							providers.ollama = {
-								endpoint = "http://127.0.0.1:11434";
-								model = "qwen2.5-coder:7b";
-								disable_tools = true;
-							};
-						};
-					};
-
 				};
 
 			};

@@ -12,7 +12,7 @@
 
 				font = {
 					name = "FiraCode NF";
-					size = 12.0;
+					size = 14.0;
 				};
 
 				settings = {

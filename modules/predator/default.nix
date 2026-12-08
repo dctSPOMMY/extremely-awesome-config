@@ -12,7 +12,6 @@
 			self.nixosModules.nixvim
 			inputs.catppuccin.nixosModules.catppuccin
 			self.nixosModules.catppuccin
-			self.nixosModules.ollama
 			self.nixosModules.agenix
 			self.nixosModules.zapret
 		];
