@@ -43,6 +43,7 @@
 			};
 
 			services.displayManager.enable = true;
+			services.lidm.config = "catppuccin-mocha";
 			systemd.services.lidm = {
 				path = [ pkgs.bash ];
 				environment = {
