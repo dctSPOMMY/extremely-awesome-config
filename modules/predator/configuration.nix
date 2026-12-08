@@ -13,7 +13,7 @@
 
 			users.users.dctspommy = {
 				isNormalUser = true;
-				extraGroups = [ "wheel" "audio" "video" "input" "networkmanager" ];
+				extraGroups = [ "wheel" "audio" "video" "input" "networkmanager" "docker" ];
 				shell = pkgs.fish;
 			};
 
@@ -43,7 +43,6 @@
 			};
 
 			services.displayManager.enable = true;
-			services.lidm.config = "catppuccin-mocha";
 			systemd.services.lidm = {
 				path = [ pkgs.bash ];
 				environment = {
@@ -103,6 +102,8 @@
 			services.openssh.enable = true;
 
 			services.postgresql.enable = true;
+
+			virtualisation.docker.enable = true;
 
 			services.printing = {
 				enable = true;
