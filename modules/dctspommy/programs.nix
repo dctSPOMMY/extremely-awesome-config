@@ -29,6 +29,7 @@
 				openrgb
 				brightnessctl
 				nerd-fonts.fira-code
+				nix-your-shell
 			];
 
 		};
