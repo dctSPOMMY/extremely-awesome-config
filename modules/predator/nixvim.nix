@@ -9,6 +9,8 @@
 				enable = true;
 				defaultEditor = true;
 
+				opts.conceallevel = 2;
+
 				colorschemes.catppuccin = {
 					enable = true;
 					settings.flavour = "mocha";
@@ -22,11 +24,12 @@
 
 					telescope.enable = true;
 
-					markview.enable = true;
-					web-devicons.enable = true;
+					mini.enable = true;
+					render-markdown.enable = true;
 
 					treesitter = {
 						enable = true;
+						grammarPackages = pkgs.vimPlugins.nvim-treesitter.allGrammars;
 						highlight.enable = true;
 						indent.enable = true;
 					};
@@ -34,6 +37,7 @@
 					lsp = {
 						enable = true;
 						servers = {
+							nixd.enable = true;
 							pyright.enable = true;
 							ruff.enable = true;
 						};

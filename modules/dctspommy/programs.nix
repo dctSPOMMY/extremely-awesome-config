@@ -22,6 +22,7 @@
 					pyjwt
 				]))
 				ruff
+				alembic
 				telegram-desktop
 				prismlauncher
 				mpv
